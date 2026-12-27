@@ -15,20 +15,20 @@ Veranstaltungen existiert.
 
 Insbesondere finden monatlich 2 offene Plenen im [Vereinsheim](https://www.openstreetmap.org/?mlat=51.14581&mlon=14.97133#map=19/51.14581/14.97133) statt, zu dem alle Leute mit Fragen, Ideen oder Gesprächsbedarf gern gesehen sind. Wir freuen uns natürlich auch über Feedback, Lob und Kritik, die uns dabei helfen, unsere Tätigkeiten weiter zu verbessern.
 
-An folgende Terminen finden 2026 Plenen statt:
+An folgende Terminen finden 2027 Plenen statt:
 
-* Januar:    06.01. | 21.01.
-* Februar:   03.02. | 18.02.
-* März:      03.02. | 18.03.
-* April:     07.04. | 15.04.
-* Mai:       05.05. | 20.05.
-* Juni:      02.06. | 17.06.
-* Juli:      07.07. | 15.07.
-* August:    04.08. | 19.08.
-* September: 01.09. | 16.09.
-* Oktober:   06.10. | 21.10.
-* November:  03.11. | 18.11.
-* Dezember:  01.12. | 16.12.
+* Januar:    05.01. | 20.01.
+* Februar:   02.02. | 17.02.
+* März:      02.02. | 17.03.
+* April:     06.04. | 21.04.
+* Mai:       04.05. | 19.05.
+* Juni:      01.06. | 16.06.
+* Juli:      06.07. | 21.07.
+* August:    03.08. | 18.08.
+* September: 07.09. | 15.09.
+* Oktober:   06.10. | 20.10.
+* November:  02.11. | 16.11.
+* Dezember:  07.12. | 15.12.
 
 Uhrzeit: 19 Uhr
 
